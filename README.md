@@ -1,6 +1,5 @@
 # 🌱 LiquiVerde - Retail Inteligente y Sostenible
 
-> **Desafío Técnico Software Engineer I - Grupo Lagos**  
 > Plataforma full-stack para optimización de compras conscientes, maximización del ahorro económico y reducción medible del impacto ambiental y social.
 
 ---
@@ -281,7 +280,7 @@ npm run build   # Compilación Vite limpia en < 1 segundo
 
 ## 🤖 Declaración de Uso de Inteligencia Artificial
 
-> **En cumplimiento con los requerimientos del Desafío Técnico de Grupo Lagos.**
+> **Transparencia en el flujo de ingeniería asistida por IA.**
 
 Para el desarrollo de este proyecto se utilizaron herramientas de asistencia basadas en LLMs (Google DeepMind Gemini / Antigravity IDE) como aceleradores de productividad:
 
