@@ -253,17 +253,16 @@ pytest tests -v
 ```
 
 ```
-============================== test session starts ==============================
+============================= test session starts =============================
 collected 44 items
 
-tests/test_api.py ....................                                    [ 45%]
-tests/test_classification.py ......                                      [ 59%]
-tests/test_knapsack.py ........                                           [ 77%]
-tests/test_knapsack_comprehensive.py .....                                [ 88%]
-tests/test_product_service.py ..                                          [ 93%]
-tests/test_scoring.py ...                                                 [100%]
+tests/test_api.py .........                                              [ 20%]
+tests/test_knapsack.py ...........                                       [ 45%]
+tests/test_product_service.py ....                                       [ 54%]
+tests/test_scoring.py ......                                             [ 68%]
+tests/test_substitution.py ..............                                [100%]
 
-============================== 44 passed in 0.42s ===============================
+======================== 44 passed, 1 warning in 0.44s ========================
 ```
 
 ### Verificación del Frontend:
